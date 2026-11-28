@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T19:29:26.639Z",
+  "updatedAt": "2026-11-28T18:15:17.984Z",
   "horizonDays": 180,
   "events": [
     {
@@ -11,18 +11,6 @@
       "area": "greater-fayetteville",
       "category": "Theater & Arts",
       "url": "https://www.distinctlyfayettevillenc.com/event/2-4-6-(2-words-4-artists-6-tracks)/30431/",
-      "source": "DistiNCtly Fayetteville",
-      "sourceKey": "distinctly"
-    },
-    {
-      "id": "distinctly-27th-annual-a-dickens-holiday-2026-11-27",
-      "title": "27th Annual A Dickens Holiday",
-      "start": "2026-11-27",
-      "end": "2026-11-27",
-      "venue": "Downtown Fayetteville",
-      "area": "nearby",
-      "category": "Festivals",
-      "url": "https://www.distinctlyfayettevillenc.com/event/27th-annual-a-dickens-holiday/30100/",
       "source": "DistiNCtly Fayetteville",
       "sourceKey": "distinctly"
     },
@@ -284,7 +272,7 @@
     {
       "source": "DistiNCtly Fayetteville",
       "state": "updated",
-      "count": 5
+      "count": 4
     },
     {
       "source": "City of Fayetteville",
