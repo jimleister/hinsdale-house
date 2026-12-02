@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:25:53.438Z",
+  "updatedAt": "2026-12-02T08:01:51.414Z",
   "horizonDays": 180,
   "events": [
     {
@@ -37,18 +37,6 @@
       "url": "https://www.distinctlyfayettevillenc.com/event/festival-of-lights-and-tinys-wonderland/32190/",
       "source": "DistiNCtly Fayetteville",
       "sourceKey": "distinctly"
-    },
-    {
-      "id": "chamber-business-networking-breakfast-2026-2026-12-01",
-      "title": "Business Networking Breakfast 2026",
-      "start": "2026-12-01T12:30:00.000Z",
-      "end": "2026-12-01T14:00:00.000Z",
-      "venue": "Greater Fayetteville area",
-      "area": "greater-fayetteville",
-      "category": "Professional",
-      "url": "https://greaterfayettevillechambernc.growthzoneapp.com/events/Details/business-networking-breakfast-2026-1881092?sourceTypeId=Website",
-      "source": "Greater Fayetteville Chamber",
-      "sourceKey": "chamber"
     },
     {
       "id": "ncmbc-textiles-and-tactical-equipment-industry-forum-2026-12-02",
