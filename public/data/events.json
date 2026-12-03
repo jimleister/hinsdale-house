@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:01:51.414Z",
+  "updatedAt": "2026-12-03T12:39:13.327Z",
   "horizonDays": 180,
   "events": [
     {
@@ -37,30 +37,6 @@
       "url": "https://www.distinctlyfayettevillenc.com/event/festival-of-lights-and-tinys-wonderland/32190/",
       "source": "DistiNCtly Fayetteville",
       "sourceKey": "distinctly"
-    },
-    {
-      "id": "ncmbc-textiles-and-tactical-equipment-industry-forum-2026-12-02",
-      "title": "Textiles and Tactical Equipment Industry Forum",
-      "start": "2026-12-02T14:00:00.000Z",
-      "end": "2026-12-02T15:30:00.000Z",
-      "venue": "Online · PostalAddress",
-      "area": "greater-fayetteville",
-      "category": "Professional",
-      "url": "https://www.ncmbc.us/event/textiles-and-tactical-equipment-industry-forum/",
-      "source": "NC Military Business Center",
-      "sourceKey": "ncmbc"
-    },
-    {
-      "id": "ncmbc-introduction-to-federal-contracting-for-small-business-owners-online-2026-12-02",
-      "title": "Introduction to Federal Contracting for Small Business Owners – Online",
-      "start": "2026-12-02T17:00:00.000Z",
-      "end": "2026-12-02T18:00:00.000Z",
-      "venue": "Fayetteville",
-      "area": "greater-fayetteville",
-      "category": "Professional",
-      "url": "https://www.ncmbc.us/event/introduction-to-federal-contracting-for-small-business-owners-online/",
-      "source": "NC Military Business Center",
-      "sourceKey": "ncmbc"
     },
     {
       "id": "ncmbc-business-insurance-101-webinar-2026-12-03",
@@ -146,6 +122,18 @@
       "sourceKey": "manual",
       "free": false,
       "featured": true
+    },
+    {
+      "id": "ncmbc-virtual-industry-day-for-usace-barracks-delivery-program-14-december-2026-12-14",
+      "title": "Virtual Industry Day for USACE Barracks Delivery Program – 14 December!",
+      "start": "2026-12-14T17:00:00.000Z",
+      "end": "2026-12-14T18:00:00.000Z",
+      "venue": "Fayetteville",
+      "area": "greater-fayetteville",
+      "category": "Festivals",
+      "url": "https://www.ncmbc.us/event/virtual-industry-day-for-usace-barracks-delivery-program-14-december/",
+      "source": "NC Military Business Center",
+      "sourceKey": "ncmbc"
     },
     {
       "id": "chamber-chamber-chatter-toastmasters-2026-12-15",
@@ -331,7 +319,7 @@
     {
       "source": "Greater Fayetteville Chamber",
       "state": "retained",
-      "count": 11,
+      "count": 10,
       "error": "403 Forbidden"
     },
     {
@@ -353,7 +341,7 @@
     {
       "source": "NC Military Business Center",
       "state": "updated",
-      "count": 5
+      "count": 4
     },
     {
       "source": "Cool Spring Downtown District",
