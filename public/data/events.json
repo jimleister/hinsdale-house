@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:39:13.327Z",
+  "updatedAt": "2026-12-04T19:09:37.066Z",
   "horizonDays": 180,
   "events": [
     {
@@ -39,18 +39,6 @@
       "sourceKey": "distinctly"
     },
     {
-      "id": "ncmbc-business-insurance-101-webinar-2026-12-03",
-      "title": "Business Insurance 101 Webinar",
-      "start": "2026-12-03T15:00:00.000Z",
-      "end": "2026-12-03T16:00:00.000Z",
-      "venue": "Online · PostalAddress",
-      "area": "greater-fayetteville",
-      "category": "Festivals",
-      "url": "https://www.ncmbc.us/event/business-insurance-101-webinar-5/",
-      "source": "NC Military Business Center",
-      "sourceKey": "ncmbc"
-    },
-    {
       "id": "distinctly-holiday-lights-in-the-garden-2026-2026-12-04",
       "title": "Holiday Lights in the Garden 2026",
       "start": "2026-12-04",
@@ -59,6 +47,18 @@
       "area": "greater-fayetteville",
       "category": "Festivals",
       "url": "https://www.distinctlyfayettevillenc.com/event/holiday-lights-in-the-garden-2026/32085/",
+      "source": "DistiNCtly Fayetteville",
+      "sourceKey": "distinctly"
+    },
+    {
+      "id": "distinctly-fayetteville-marksmen-back-to-the-future-night-2026-12-04",
+      "title": "Fayetteville Marksmen: Back to the Future Night",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "venue": "Crown Complex",
+      "area": "short-drive",
+      "category": "Sports",
+      "url": "https://www.distinctlyfayettevillenc.com/event/fayetteville-marksmen%3a-back-to-the-future-night/31551/",
       "source": "DistiNCtly Fayetteville",
       "sourceKey": "distinctly"
     },
@@ -248,7 +248,7 @@
     {
       "source": "DistiNCtly Fayetteville",
       "state": "updated",
-      "count": 4
+      "count": 5
     },
     {
       "source": "City of Fayetteville",
@@ -340,8 +340,9 @@
     },
     {
       "source": "NC Military Business Center",
-      "state": "updated",
-      "count": 4
+      "state": "retained",
+      "count": 4,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "source": "Cool Spring Downtown District",
