@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:09:37.066Z",
+  "updatedAt": "2026-12-05T18:47:50.519Z",
   "horizonDays": 180,
   "events": [
     {
@@ -27,18 +27,6 @@
       "sourceKey": "distinctly"
     },
     {
-      "id": "distinctly-festival-of-lights-and-tiny-s-wonderland-2026-11-27",
-      "title": "Festival of Lights and Tiny's Wonderland",
-      "start": "2026-11-27",
-      "end": "2026-12-27",
-      "venue": "Sweet Valley Ranch",
-      "area": "greater-fayetteville",
-      "category": "Theater & Arts",
-      "url": "https://www.distinctlyfayettevillenc.com/event/festival-of-lights-and-tinys-wonderland/32190/",
-      "source": "DistiNCtly Fayetteville",
-      "sourceKey": "distinctly"
-    },
-    {
       "id": "distinctly-holiday-lights-in-the-garden-2026-2026-12-04",
       "title": "Holiday Lights in the Garden 2026",
       "start": "2026-12-04",
@@ -51,14 +39,26 @@
       "sourceKey": "distinctly"
     },
     {
-      "id": "distinctly-fayetteville-marksmen-back-to-the-future-night-2026-12-04",
-      "title": "Fayetteville Marksmen: Back to the Future Night",
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "venue": "Crown Complex",
-      "area": "short-drive",
-      "category": "Sports",
-      "url": "https://www.distinctlyfayettevillenc.com/event/fayetteville-marksmen%3a-back-to-the-future-night/31551/",
+      "id": "distinctly-the-best-christmas-pageant-ever-2026-2026-12-05",
+      "title": "The Best Christmas Pageant Ever 2026",
+      "start": "2026-12-05",
+      "end": "2026-12-20",
+      "venue": "Cape Fear Regional Theatre",
+      "area": "nearby",
+      "category": "Theater & Arts",
+      "url": "https://www.distinctlyfayettevillenc.com/event/the-best-christmas-pageant-ever-2026/31572/",
+      "source": "DistiNCtly Fayetteville",
+      "sourceKey": "distinctly"
+    },
+    {
+      "id": "distinctly-cape-fear-coin-club-show-2026-12-05",
+      "title": "Cape Fear Coin Club Show",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "venue": "Kiwanis Recreation Center",
+      "area": "greater-fayetteville",
+      "category": "Recreation & Social",
+      "url": "https://www.distinctlyfayettevillenc.com/event/cape-fear-coin-club-show/31789/",
       "source": "DistiNCtly Fayetteville",
       "sourceKey": "distinctly"
     },
@@ -340,9 +340,8 @@
     },
     {
       "source": "NC Military Business Center",
-      "state": "retained",
-      "count": 4,
-      "error": "The operation was aborted due to timeout"
+      "state": "updated",
+      "count": 3
     },
     {
       "source": "Cool Spring Downtown District",
