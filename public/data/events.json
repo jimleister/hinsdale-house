@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:47:50.519Z",
+  "updatedAt": "2026-12-06T18:45:13.079Z",
   "horizonDays": 180,
   "events": [
     {
@@ -61,17 +61,6 @@
       "url": "https://www.distinctlyfayettevillenc.com/event/cape-fear-coin-club-show/31789/",
       "source": "DistiNCtly Fayetteville",
       "sourceKey": "distinctly"
-    },
-    {
-      "id": "fsu-planetarium-telescopes-2026",
-      "title": "All About Telescopes",
-      "start": "2026-12-06T00:00:00.000Z",
-      "venue": "Fayetteville State University Planetarium",
-      "area": "short-drive",
-      "category": "Family",
-      "url": "https://www.uncfsu.edu/about-fsu/community/planetarium",
-      "source": "Fayetteville State Planetarium",
-      "sourceKey": "manual"
     },
     {
       "id": "chamber-chamber-chatter-toastmasters-2026-12-08",
