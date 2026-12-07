@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:45:13.079Z",
+  "updatedAt": "2026-12-07T23:51:02.509Z",
   "horizonDays": 180,
   "events": [
     {
@@ -47,18 +47,6 @@
       "area": "nearby",
       "category": "Theater & Arts",
       "url": "https://www.distinctlyfayettevillenc.com/event/the-best-christmas-pageant-ever-2026/31572/",
-      "source": "DistiNCtly Fayetteville",
-      "sourceKey": "distinctly"
-    },
-    {
-      "id": "distinctly-cape-fear-coin-club-show-2026-12-05",
-      "title": "Cape Fear Coin Club Show",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "venue": "Kiwanis Recreation Center",
-      "area": "greater-fayetteville",
-      "category": "Recreation & Social",
-      "url": "https://www.distinctlyfayettevillenc.com/event/cape-fear-coin-club-show/31789/",
       "source": "DistiNCtly Fayetteville",
       "sourceKey": "distinctly"
     },
@@ -236,7 +224,7 @@
   "sources": [
     {
       "source": "DistiNCtly Fayetteville",
-      "state": "updated",
+      "state": "retained",
       "count": 5
     },
     {
