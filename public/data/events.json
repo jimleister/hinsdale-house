@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:51:02.509Z",
+  "updatedAt": "2026-12-08T21:57:33.713Z",
   "horizonDays": 180,
   "events": [
     {
@@ -49,30 +49,6 @@
       "url": "https://www.distinctlyfayettevillenc.com/event/the-best-christmas-pageant-ever-2026/31572/",
       "source": "DistiNCtly Fayetteville",
       "sourceKey": "distinctly"
-    },
-    {
-      "id": "chamber-chamber-chatter-toastmasters-2026-12-08",
-      "title": "CHAMBER CHATTER - TOASTMASTERS",
-      "start": "2026-12-08T12:30:00.000Z",
-      "end": "2026-12-08T14:00:00.000Z",
-      "venue": "Greater Fayetteville area",
-      "area": "greater-fayetteville",
-      "category": "Professional",
-      "url": "https://greaterfayettevillechambernc.growthzoneapp.com/events/Details/chamber-chatter-toastmasters-1689084?sourceTypeId=Website",
-      "source": "Greater Fayetteville Chamber",
-      "sourceKey": "chamber"
-    },
-    {
-      "id": "ncmbc-combat-systems-quarterly-industry-forum-2026-12-08",
-      "title": "Combat Systems Quarterly Industry Forum",
-      "start": "2026-12-08T14:00:00.000Z",
-      "end": "2026-12-08T15:30:00.000Z",
-      "venue": "Online · PostalAddress",
-      "area": "greater-fayetteville",
-      "category": "Professional",
-      "url": "https://www.ncmbc.us/event/combat-systems-quarterly-industry-forum-3/",
-      "source": "NC Military Business Center",
-      "sourceKey": "ncmbc"
     },
     {
       "id": "ncmbc-medical-quarterly-industry-forum-2026-12-10",
@@ -225,7 +201,7 @@
     {
       "source": "DistiNCtly Fayetteville",
       "state": "retained",
-      "count": 5
+      "count": 4
     },
     {
       "source": "City of Fayetteville",
