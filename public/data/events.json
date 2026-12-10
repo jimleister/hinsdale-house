@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:57:33.713Z",
+  "updatedAt": "2026-12-10T00:55:47.459Z",
   "horizonDays": 180,
   "events": [
     {
@@ -272,7 +272,7 @@
     {
       "source": "Greater Fayetteville Chamber",
       "state": "retained",
-      "count": 10,
+      "count": 9,
       "error": "403 Forbidden"
     },
     {
@@ -294,7 +294,7 @@
     {
       "source": "NC Military Business Center",
       "state": "updated",
-      "count": 3
+      "count": 2
     },
     {
       "source": "Cool Spring Downtown District",
