@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:55:47.459Z",
+  "updatedAt": "2026-12-11T03:33:00.384Z",
   "horizonDays": 180,
   "events": [
     {
@@ -49,18 +49,6 @@
       "url": "https://www.distinctlyfayettevillenc.com/event/the-best-christmas-pageant-ever-2026/31572/",
       "source": "DistiNCtly Fayetteville",
       "sourceKey": "distinctly"
-    },
-    {
-      "id": "ncmbc-medical-quarterly-industry-forum-2026-12-10",
-      "title": "Medical Quarterly Industry Forum",
-      "start": "2026-12-10T14:00:00.000Z",
-      "end": "2026-12-10T15:30:00.000Z",
-      "venue": "Online · PostalAddress",
-      "area": "greater-fayetteville",
-      "category": "Professional",
-      "url": "https://www.ncmbc.us/event/medical-quarterly-industry-forum-4/",
-      "source": "NC Military Business Center",
-      "sourceKey": "ncmbc"
     },
     {
       "id": "disney-on-ice-2026",
@@ -125,6 +113,18 @@
       "sourceKey": "chamber"
     },
     {
+      "id": "ncmbc-introduction-to-federal-contracting-2027-02-03",
+      "title": "Introduction to Federal Contracting",
+      "start": "2027-02-03T14:00:00.000Z",
+      "end": "2027-02-03T15:30:00.000Z",
+      "venue": "Fayetteville",
+      "area": "greater-fayetteville",
+      "category": "Professional",
+      "url": "https://www.ncmbc.us/event/introduction-to-federal-contracting-8/",
+      "source": "NC Military Business Center",
+      "sourceKey": "ncmbc"
+    },
+    {
       "id": "chamber-chamber-chatter-toastmasters-2027-02-09",
       "title": "CHAMBER CHATTER - TOASTMASTERS",
       "start": "2027-02-09T12:30:00.000Z",
@@ -147,6 +147,18 @@
       "url": "https://greaterfayettevillechambernc.growthzoneapp.com/events/Details/chamber-chatter-toastmasters-1689126?sourceTypeId=Website",
       "source": "Greater Fayetteville Chamber",
       "sourceKey": "chamber"
+    },
+    {
+      "id": "ncmbc-setting-up-for-contracting-success-tools-and-systems-you-need-online-2027-02-18",
+      "title": "Setting Up for Contracting Success: Tools and Systems You Need (online)",
+      "start": "2027-02-18T15:00:00.000Z",
+      "end": "2027-02-18T16:30:00.000Z",
+      "venue": "Fayetteville",
+      "area": "greater-fayetteville",
+      "category": "Professional",
+      "url": "https://www.ncmbc.us/event/6192/",
+      "source": "NC Military Business Center",
+      "sourceKey": "ncmbc"
     },
     {
       "id": "chamber-chamber-chatter-toastmasters-2027-03-09",
@@ -294,7 +306,7 @@
     {
       "source": "NC Military Business Center",
       "state": "updated",
-      "count": 2
+      "count": 3
     },
     {
       "source": "Cool Spring Downtown District",
