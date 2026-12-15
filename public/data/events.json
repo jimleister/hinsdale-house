@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:57:20.560Z",
+  "updatedAt": "2026-12-15T07:42:33.635Z",
   "horizonDays": 180,
   "events": [
     {
@@ -49,18 +49,6 @@
       "url": "https://www.distinctlyfayettevillenc.com/event/the-best-christmas-pageant-ever-2026/31572/",
       "source": "DistiNCtly Fayetteville",
       "sourceKey": "distinctly"
-    },
-    {
-      "id": "ncmbc-virtual-industry-day-for-usace-barracks-delivery-program-14-december-2026-12-14",
-      "title": "Virtual Industry Day for USACE Barracks Delivery Program – 14 December!",
-      "start": "2026-12-14T17:00:00.000Z",
-      "end": "2026-12-14T18:00:00.000Z",
-      "venue": "Fayetteville",
-      "area": "greater-fayetteville",
-      "category": "Festivals",
-      "url": "https://www.ncmbc.us/event/virtual-industry-day-for-usace-barracks-delivery-program-14-december/",
-      "source": "NC Military Business Center",
-      "sourceKey": "ncmbc"
     },
     {
       "id": "chamber-chamber-chatter-toastmasters-2026-12-15",
@@ -292,12 +280,13 @@
     {
       "source": "NC Military Business Center",
       "state": "updated",
-      "count": 3
+      "count": 2
     },
     {
       "source": "Cool Spring Downtown District",
       "state": "retained",
-      "count": 0
+      "count": 0,
+      "error": "The operation was aborted due to timeout"
     }
   ]
 }
