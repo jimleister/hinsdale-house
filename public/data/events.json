@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:46:10.184Z",
+  "updatedAt": "2026-12-16T19:56:23.537Z",
   "horizonDays": 180,
   "events": [
     {
@@ -246,7 +246,7 @@
     {
       "source": "Greater Fayetteville Chamber",
       "state": "retained",
-      "count": 9,
+      "count": 8,
       "error": "403 Forbidden"
     },
     {
