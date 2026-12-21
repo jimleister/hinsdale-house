@@ -1,19 +1,7 @@
 {
-  "updatedAt": "2026-12-20T15:41:59.010Z",
+  "updatedAt": "2026-12-21T19:50:15.133Z",
   "horizonDays": 180,
   "events": [
-    {
-      "id": "distinctly-2-4-6-2-words-4-artists-6-tracks-2026-11-06",
-      "title": "2 - 4 - 6 (2 words, 4 artists, 6 tracks)",
-      "start": "2026-11-06",
-      "end": "2026-12-20",
-      "venue": "The Arts Council of Fayetteville | Cumberland County",
-      "area": "greater-fayetteville",
-      "category": "Theater & Arts",
-      "url": "https://www.distinctlyfayettevillenc.com/event/2-4-6-(2-words-4-artists-6-tracks)/30431/",
-      "source": "DistiNCtly Fayetteville",
-      "sourceKey": "distinctly"
-    },
     {
       "id": "distinctly-fayetteville-holiday-lights-2026-11-27",
       "title": "Fayetteville Holiday Lights",
@@ -23,30 +11,6 @@
       "area": "nearby",
       "category": "Festivals",
       "url": "https://www.distinctlyfayettevillenc.com/event/fayetteville-holiday-lights/28968/",
-      "source": "DistiNCtly Fayetteville",
-      "sourceKey": "distinctly"
-    },
-    {
-      "id": "distinctly-holiday-lights-in-the-garden-2026-2026-12-04",
-      "title": "Holiday Lights in the Garden 2026",
-      "start": "2026-12-04",
-      "end": "2026-12-20",
-      "venue": "Cape Fear Botanical Garden",
-      "area": "greater-fayetteville",
-      "category": "Festivals",
-      "url": "https://www.distinctlyfayettevillenc.com/event/holiday-lights-in-the-garden-2026/32085/",
-      "source": "DistiNCtly Fayetteville",
-      "sourceKey": "distinctly"
-    },
-    {
-      "id": "distinctly-the-best-christmas-pageant-ever-2026-2026-12-05",
-      "title": "The Best Christmas Pageant Ever 2026",
-      "start": "2026-12-05",
-      "end": "2026-12-20",
-      "venue": "Cape Fear Regional Theatre",
-      "area": "nearby",
-      "category": "Theater & Arts",
-      "url": "https://www.distinctlyfayettevillenc.com/event/the-best-christmas-pageant-ever-2026/31572/",
       "source": "DistiNCtly Fayetteville",
       "sourceKey": "distinctly"
     },
