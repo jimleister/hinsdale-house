@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:15:21.506Z",
+  "updatedAt": "2026-12-26T16:27:47.661Z",
   "horizonDays": 180,
   "events": [
     {
@@ -231,8 +231,9 @@
     },
     {
       "source": "NC Military Business Center",
-      "state": "updated",
-      "count": 2
+      "state": "retained",
+      "count": 2,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "source": "Cool Spring Downtown District",
