@@ -1,19 +1,7 @@
 {
-  "updatedAt": "2026-12-31T17:55:41.554Z",
+  "updatedAt": "2027-01-01T18:16:06.622Z",
   "horizonDays": 180,
   "events": [
-    {
-      "id": "distinctly-fayetteville-holiday-lights-2026-11-27",
-      "title": "Fayetteville Holiday Lights",
-      "start": "2026-11-27",
-      "end": "2026-12-31",
-      "venue": "Segra Stadium",
-      "area": "nearby",
-      "category": "Festivals",
-      "url": "https://www.distinctlyfayettevillenc.com/event/fayetteville-holiday-lights/28968/",
-      "source": "DistiNCtly Fayetteville",
-      "sourceKey": "distinctly"
-    },
     {
       "id": "chamber-chamber-chatter-toastmasters-2027-01-12",
       "title": "CHAMBER CHATTER - TOASTMASTERS",
